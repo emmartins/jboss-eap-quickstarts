@@ -1,0 +1,1 @@
+This repository branch contains the latest release of the Red Hat JBoss EAP 7.4 Quickstarts. Please download/checkout it, and refer to the root README.html for more information.  
